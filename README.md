@@ -218,7 +218,7 @@ npm install
 npm run dev
 ```
 
-Open [https://radiant-sorbet-ae18a0.netlify.app/](https://radiant-sorbet-ae18a0.netlify.app/)
+Open [https://propval-market-analyzer.netlify.app/](https://propval-market-analyzer.netlify.app/)
 
 ### Option 2: Full Stack Setup
 
